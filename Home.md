@@ -33,7 +33,7 @@ Marku 是一个轻量的本地游戏配置码管理工具，用于记录《暗�
 - 类型筛选、配置详情和一键复制
 - 手动拖动调整配置顺序
 - 白天和黑夜主题
-- 预览全部配置码并导出 TXT
+- 支持严格校验的 TXT 导入与导出
 - 获取双游戏官方更新公告并进行本地缓存
 - 本地 JSON 数据存储
 
@@ -115,7 +115,7 @@ The portable build includes the required Node.js runtime. Regular users do not n
 - Filter by type, inspect details, and copy codes
 - Reorder entries with drag and drop
 - Light and dark themes
-- Preview all configuration codes and export them as TXT
+- Import and export TXT files with strict validation
 - Fetch and cache official update announcements
 - Store data in local JSON files
 
