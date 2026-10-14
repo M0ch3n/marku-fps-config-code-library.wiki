@@ -34,6 +34,7 @@ Marku 是一个轻量的本地游戏配置码管理工具，用于记录《暗�
 - 手动拖动调整配置顺序
 - 白天和黑夜主题
 - 支持严格校验的 TXT 导入与导出
+- 分类导入支持三角洲行动、暗区突围配置码、暗区突围设置码和全部配置
 - 获取双游戏官方更新公告并进行本地缓存
 - 本地 JSON 数据存储
 
@@ -116,6 +117,7 @@ The portable build includes the required Node.js runtime. Regular users do not n
 - Reorder entries with drag and drop
 - Light and dark themes
 - Import and export TXT files with strict validation
+- Import scopes for Delta Force codes, Arena Breakout codes, Arena Breakout settings, or all data
 - Fetch and cache official update announcements
 - Store data in local JSON files
 
