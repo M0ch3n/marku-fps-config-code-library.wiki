@@ -14,7 +14,7 @@ Marku 是一个轻量的本地游戏配置码管理工具，用于记录《暗�
 
 ### 下载与安装
 
-1. 打开 [最新 Release](https://github.com/26434288-a11y/marku-fps-config-code-library/releases/latest)。
+1. 打开 [最新 Release](https://github.com/M0ch3n/marku-fps-config-code-library/releases/latest)。
 2. 下载 `Marku-Code-Library.zip`。
 3. 将压缩包完整解压。
 4. 双击 `Marku.exe`。
@@ -27,6 +27,8 @@ Marku 是一个轻量的本地游戏配置码管理工具，用于记录《暗�
 ### 主要功能
 
 - 暗区突围：无限、三角洲行动双游戏管理
+- 记住最后停留的游戏页签
+- 中英文界面切换；英文模式仅显示英文格式配置码，价格不显示单位
 - 改枪码和配装码管理
 - 暗区突围：无限游戏、控制、后处理设置码管理
 - 按枪械描述搜索，支持拼音和拼音首字母
@@ -74,9 +76,9 @@ Marku/
 
 ### 反馈与贡献
 
-- [提交问题或建议](https://github.com/26434288-a11y/marku-fps-config-code-library/issues/new/choose)
-- [查看更新日志](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/CHANGELOG.md)
-- [查看常见问题](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/FAQ.md)
+- [提交问题或建议](https://github.com/M0ch3n/marku-fps-config-code-library/issues/new/choose)
+- [查看更新日志](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/CHANGELOG.md)
+- [查看常见问题](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/FAQ.md)
 
 ### 安全说明
 
@@ -84,7 +86,7 @@ Marku/
 
 ### 许可证
 
-本项目使用 [MIT License](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/LICENSE)。
+本项目使用 [MIT License](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/LICENSE)。
 
 ---
 
@@ -98,7 +100,7 @@ The project is built with plain HTML, CSS, JavaScript, and Node.js. It does not 
 
 ### Download and Installation
 
-1. Open the [latest release](https://github.com/26434288-a11y/marku-fps-config-code-library/releases/latest).
+1. Open the [latest release](https://github.com/M0ch3n/marku-fps-config-code-library/releases/latest).
 2. Download `Marku-Code-Library.zip`.
 3. Extract the entire archive.
 4. Double-click `Marku.exe`.
@@ -111,6 +113,8 @@ The portable build includes the required Node.js runtime. Regular users do not n
 ### Features
 
 - Manage Arena Breakout: Infinite and Delta Force data
+- Remember the last selected game tab
+- Switch between Chinese and English; English mode shows English-format codes with unitless prices
 - Store weapon build codes and loadout codes
 - Store Arena Breakout settings codes
 - Search weapon descriptions with Pinyin and Pinyin initials
@@ -158,9 +162,9 @@ If announcements were loaded successfully before, the application will keep show
 
 ### Feedback and Contributions
 
-- [Report an issue or submit a suggestion](https://github.com/26434288-a11y/marku-fps-config-code-library/issues/new/choose)
-- [Read the changelog](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/CHANGELOG.md)
-- [Read the FAQ](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/FAQ.md)
+- [Report an issue or submit a suggestion](https://github.com/M0ch3n/marku-fps-config-code-library/issues/new/choose)
+- [Read the changelog](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/CHANGELOG.md)
+- [Read the FAQ](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/FAQ.md)
 
 ### Security Notice
 
@@ -168,4 +172,4 @@ This version does not provide accounts or access control. It is intended for per
 
 ### License
 
-This project is licensed under the [MIT License](https://github.com/26434288-a11y/marku-fps-config-code-library/blob/main/LICENSE).
+This project is licensed under the [MIT License](https://github.com/M0ch3n/marku-fps-config-code-library/blob/main/LICENSE).
